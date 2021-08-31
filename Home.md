@@ -22,12 +22,12 @@ Full list coming soon
 
 ## Ranks 
 
-> Player
-> Emerald
-> Streamer
-> Developer
-> Admin
-> Founder
+> * Player
+> * Emerald
+> * Streamer
+> * Developer
+> * Admin
+> * Founder
 
 ## Socials
 
