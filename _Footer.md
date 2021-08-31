@@ -1,1 +1,1 @@
-Footer Text here
+AydaaCraft Wiki page
