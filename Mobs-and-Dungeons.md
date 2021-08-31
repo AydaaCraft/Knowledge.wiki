@@ -7,6 +7,10 @@ Coming soon
 
 Coming Soon
 
+## Foreign Coins
+
+Coming soon
+
 
 ## Adventurers Guild/Hub
 
