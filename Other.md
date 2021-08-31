@@ -2,6 +2,9 @@
 
 Coming soon
 
+## Other Commands
+
+Coming soon
 
 ## MarchMadness
 
