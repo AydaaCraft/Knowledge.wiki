@@ -15,3 +15,20 @@ Since 1.17 the server has gone through an overhaul bringing new exciting feature
 * Dungeons and Lairs
 * New customised Realm world generation (Coming soon0
 * Added new biomes and villages into Skylands world generation (Coming soon)
+
+## Server Features
+
+Full list coming soon
+
+## Ranks 
+
+> Player
+> Emerald
+> Streamer
+> Developer
+> Admin
+> Founder
+
+## Socials
+
+Links here
